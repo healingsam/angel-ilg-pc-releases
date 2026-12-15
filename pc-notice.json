@@ -90,6 +90,19 @@
       "files": [],
       "registDt": "2026-12-11T11:59:32",
       "updateDt": "2026-12-13T02:24:56"
+    },
+    {
+      "oid": 1797328285093,
+      "title": "보건이용기록 화면에서 수정  ON/OFF 기능",
+      "content": "<p dir=\"auto\">천사일지 기능 추가입니다.</p>\n<p dir=\"auto\">보건이용기록 화면에&nbsp;아이콘(주황 연필)을 바로 켜고 끌 수 있는 ON/OFF 스위치를 넣었습니다.</p>\n<p dir=\"auto\">보건이용기록 화면에서 바로 수정할 수 있게 해 달라는 요청과,</p>\n<p dir=\"auto\">수정 아이콘 없이 기록만 깔끔하게 보고 싶다는 의견이 함께 있었습니다.</p>\n<p dir=\"auto\">양쪽 의견을 다 수렴하면서 직관적으로 알 수 있게 하려고 고민하다가,</p>\n<p dir=\"auto\">화면에서 바로 켜고 끄는 스위치로 해결했습니다.</p>\n<p dir=\"auto\">온라인 천사일지는 화면을 새로고침하시면 바로 사용하실 수 있습니다.</p>\n<p dir=\"auto\">&nbsp;PC버전은 메인 화면 왼쪽 위 버전이 1.0.1172 이상으로 업데이트된 뒤에 사용하실 수 있습니다.</p>\n<p dir=\"auto\"><strong><span class=\"font-semibold\" data-streamdown=\"strong\">사용 방법</span></strong></p>\n<ol class=\"list-inside list-decimal whitespace-normal [li_&amp;]:ps-6\" data-streamdown=\"ordered-list\">\n<li class=\"py-1 [&amp;&gt;p]:inline\" dir=\"auto\" data-streamdown=\"list-item\">학생 이름 옆의 학생이력 아이콘을 눌러 「보건이용기록」 창을 엽니다.</li>\n<li class=\"py-1 [&amp;&gt;p]:inline\" dir=\"auto\" data-streamdown=\"list-item\">창 위쪽 「건강기초현황」 옆에 연필 아이콘과 ON/OFF 스위치가 있습니다.<br><img src=\"https://raw.githubusercontent.com/healingsam/angel-ilg-pc-releases/main/pc-notice-files/1797328285093/img-1797328285094-1.png\"><br>\n<h3><span style=\"color: #ba372a;\"><strong>==&gt;(위)&nbsp; 수정아이콘을 On한 상태 : </strong></span>보건이용기록 화면에서 바로 수정이 가능합니다.</h3>\n</li>\n<li class=\"py-1 [&amp;&gt;p]:inline\" dir=\"auto\" data-streamdown=\"list-item\">\n<h3>&nbsp;</h3>\n<h3><strong><span style=\"color: #ba372a;\">==&gt; (아래 )수정 아이콘을 Off한 상태 :&nbsp;</span></strong>보건이용 기록 화면에서 수정 아이콘이 안보여 깔끔합니다.<img src=\"https://raw.githubusercontent.com/healingsam/angel-ilg-pc-releases/main/pc-notice-files/1797328285093/img-1797328287244-2.png\"></h3>\n</li>\n<li class=\"py-1 [&amp;&gt;p]:inline\" dir=\"auto\" data-streamdown=\"list-item\">스위치에서 ON/OFF를 선택하면 수정 아이콘이 보였다 안 보였다 합니다.\n<ul class=\"list-inside list-disc whitespace-normal [li_&amp;]:ps-6\" data-streamdown=\"unordered-list\">\n<li class=\"py-1 [&amp;&gt;p]:inline\" dir=\"auto\" data-streamdown=\"list-item\">ON: 스위치가 초록색입니다. 증상&middot;처치 옆과 건강기초현황 옆에 주황 연필이 보이고, 눌러서 바로 수정할 수 있습니다.</li>\n<li class=\"py-1 [&amp;&gt;p]:inline\" dir=\"auto\" data-streamdown=\"list-item\">OFF: 스위치가 회색입니다. 창 안의 연필이 모두 숨어서 기록만 깔끔하게 보입니다.</li>\n</ul>\n</li>\n<li class=\"py-1 [&amp;&gt;p]:inline\" dir=\"auto\" data-streamdown=\"list-item\">선택하신 상태는 그 컴퓨터에 기억되어, 다음에 창을 열어도 그대로 유지됩니다. 처음에는 ON으로 되어 있습니다.</li>\n</ol>\n<p dir=\"auto\">보건이용기록에서 수정한 자료는 해당 날짜의 일지 원본에도 함께 반영됩니다.</p>\n<p dir=\"auto\">사용해보시고 불편한 사항이나 더 필요한 기능은 언제든지 편~하게 글 남겨주시면 꼭 해결해 드릴게요.</p>",
+      "flag": "1",
+      "popupYn": "Y",
+      "popupStartAt": "2026-12-16T10:00",
+      "popupEndAt": "2026-12-17T18:50",
+      "popupPriority": 1,
+      "files": [],
+      "registDt": "2026-12-15T18:51:25",
+      "updateDt": "2026-12-15T18:51:25"
     }
   ]
 }
