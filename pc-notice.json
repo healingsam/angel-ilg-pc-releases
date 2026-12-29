@@ -134,6 +134,21 @@
       "files": [],
       "registDt": "2026-12-18T08:26:03",
       "updateDt": "2026-12-23T22:44:03"
+    },
+    {
+      "oid": 1798507101815,
+      "title": "건강기초조사서 자동화 시스템 구축",
+      "content": "<div>안녕하세요</div>\n<div>&nbsp;</div>\n<div>3월에 학생 건강기초조사서를 취합하실 때 쓰실 수 있도록,</div>\n<div>건강기초조사 자동화 기능을 만들어 천사일지에 넣으려고 합니다.</div>\n<div>만들기 전에 현장 선생님들의 의견을 먼저 듣고 반영하고자 하니,</div>\n<div>많은 의견 부탁드립니다.</div>\n<p>&nbsp;</p>\n<p><a href=\"https://www.1004bang.net/new/board/1004_25/1592698\">천사방 의견 게시 글 바로가기 GO&nbsp;</a></p>\n<p><br><br></p>",
+      "flag": "1",
+      "popupYn": "Y",
+      "popupStartAt": "2026-12-29T10:17",
+      "popupEndAt": "2027-01-05T10:17",
+      "popupPriority": 1,
+      "popupDailyStart": "10:21",
+      "popupDailyEnd": "23:00",
+      "files": [],
+      "registDt": "2026-12-29T10:18:21",
+      "updateDt": "2026-12-29T10:18:21"
     }
   ]
 }
